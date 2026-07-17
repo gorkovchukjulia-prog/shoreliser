@@ -8,10 +8,10 @@ Processing provider for batch / Model Builder use.
 
 | Tab | Step | What it does |
 |-----|------|--------------|
-| 1 · Prep | Clip & split baseline | Clips baseline + shorelines to a selected beach polygon, splits the baseline into fixed-length segments numbered in a `longi` field, and adds a normalized `date_clean` (YYYYMMDD) field. |
-| 2 · Hovmöller | Hovmöller diagram | Casts transects from the baseline, builds width + change rasters and raw/grid point layers, plus a labelled axis-grid overlay (years × longi segments). |
-| 3 · Stats | Extract stats & zoom | Computes DSAS statistics (SCE, NSM, EPR, MSP, SD, CV, LRR, LSE, LCI, R²) within a drawn extent and zooms to the area. |
-| 4 · Cube | Space-time cube | Generates an offline Plotly HTML (3D cube + 2D OSM map) and opens it in the browser. |
+| 1 · Prep | Clip & split baseline | Clips the baseline and shoreline layers to the selected beach polygon, splits the baseline into fixed-length segments stored in the longi field, and creates a normalized date_clean field in YYYYMMDD format.. |
+| 2 · Hovmöller | Hovmöller diagram | Generates transects from the baseline and creates the shoreline-width and change rasters (Hovmöller), raw and gridded point layers, and a labelled axis grid based on years and longi segments |
+| 3 · Zoom | Select and zoom to area | Lets the user draw an area of interest on the map and zooms to the selected extent for detailed analysis. |
+| 4 · 3D | Space-time visualisation | Creates a 3D space-time visualization from the shoreline data using an isosurface and generates an offline Plotly HTML with the 3D model and a 2D OSM reference map. |
 
 The reference epoch for the integer day index is **1984-01-01** everywhere
 (editable per step). Outputs are temporary layers, auto-loaded into the project,
