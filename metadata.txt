@@ -1,0 +1,16 @@
+[general]
+name=Shoreliser
+qgisMinimumVersion=3.34
+description=Shoreline change analysis pipeline: clip, Hovmöller diagram, DSAS statistics, and an interactive space-time cube — driven from a 4-tab side panel.
+version=0.1.0
+author=Iuliia Horkovchuk
+email=gorkovchukjulia@gmail.com
+about=Converts the four-step shoreline analysis Processing scripts into a dockable plugin with a tabbed panel. Provides both a Processing provider and a guided UI.
+tracker=TODO
+repository=TODO
+experimental=True
+deprecated=False
+hasProcessingProvider=yes
+icon=icons/icon.svg
+tags=shoreline,coastal,hovmoller,dsas,raster,vector
+category=Plugins

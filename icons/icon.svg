@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2e9bd6"/>
+      <stop offset="1" stop-color="#1565a6"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="12" fill="#f4f7f9"/>
+  <!-- sand -->
+  <path d="M0 40 Q16 30 32 36 T64 34 V64 H0 Z" fill="#e7d6a8"/>
+  <!-- sea -->
+  <path d="M0 40 Q16 30 32 36 T64 34 V0 H0 Z" fill="url(#sea)"/>
+  <!-- shoreline curves (time series) -->
+  <path d="M2 42 Q18 33 34 38 T62 36" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.9"/>
+  <path d="M2 47 Q18 39 34 43 T62 41" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.6"/>
+  <path d="M2 52 Q18 45 34 48 T62 46" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.4"/>
+  <!-- transects -->
+  <g stroke="#d9534f" stroke-width="1.6">
+    <line x1="12" y1="34" x2="12" y2="54"/>
+    <line x1="28" y1="32" x2="28" y2="52"/>
+    <line x1="44" y1="33" x2="44" y2="51"/>
+  </g>
+</svg>
